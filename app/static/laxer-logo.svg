@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs><filter id="s" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect width="512" height="512" rx="115" fill="#001534"/>
+<path d="M91.6,472.8 L48.4,431.2 L267.9,226.3 L288.1,245.7 Z" fill="#2FE85C" opacity="0.22" filter="url(#s)"/>
+<path d="M82.2,463.8 L57.8,440.2 L272.2,230.5 L283.8,241.5 Z" fill="#2FE85C"/>
+<circle cx="278" cy="236" r="34" fill="#9CFFB0" opacity="0.5" filter="url(#s)"/>
+<path d="M278,104 Q278,236 410,236 Q278,236 278,368 Q278,236 146,236 Q278,236 278,104 Z" fill="#28DFD1"/>
+</svg>
